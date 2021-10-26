@@ -5,7 +5,7 @@ PlayTimes can be downloaded [here](https://www.spigotmc.org/resources/playtimes-
 
 ***
 
-## Features:
+## Features
 
 ⋯ Custom messages!   
 ⋯ Check total time played on server!   
