@@ -90,3 +90,10 @@ To use PlaceholderAPI placeholders in HolographicDisplays holograms, you need to
 
 `%timeleft%` - Gets time left in cooldown for /toppt  
 
+
+
+***
+
+
+`Want more Placeholders?`  
+Request to have placeholders added/changed [here!](https://github.com/CodedRed-Spigot/PlayTimes/issues)
