@@ -1,8 +1,8 @@
-### Welcome to the PlayTimes wiki!
+Welcome to the PlayTimes wiki!
 
 PlayTimes can be downloaded [here](https://www.spigotmc.org/resources/playtimes-check-players-playtime-server-uptime.58858/)! 
 
-## Features:
+Features:
 ⋯ Custom messages!
 
 ⋯ Check total time played on server!
