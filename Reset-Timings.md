@@ -1,3 +1,4 @@
+### How to reset player playtimes
 **PlayTimes does not have an Official way to reset the time.**   
 This feature is being worked on. Until then you can do it manually!
 
