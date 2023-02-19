@@ -22,13 +22,13 @@ playtime:
   locale: "US"
   timezone: "CDT"
 ```
-### `format` is fully customizable. <br>
+### `format`
 Some examples of format usages: <br>
 <img src="https://imgur.com/u1Ivn8H.png" width=450 alt="Example Chart" title="Format Examples">
 <br> Additional information can be found here: https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html
 
-### <br> Next, `locale`. 
-<br> Some popular locale values are:
+### <br> `locale`. 
+Some popular locale values are:
 ```
 en-US
 en-CA
