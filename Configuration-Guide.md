@@ -20,7 +20,6 @@ First I'll mention the `format`, `locale`, and `timezone`. <br>
 playtime:
   format: "HH:mm:ss"
   locale: "US"
-  timezone: "CDT"
 ```
 ### `format`
 Some examples of format usages: <br>
@@ -43,17 +42,6 @@ es-MX
 ```
 <br> A **complete** list of all locale options can be found here: https://www.oracle.com/java/technologies/javase/jdk8-jre8-suported-locales.html
 <br> Additional information about Locale can be found here: https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html
-
-### `timezone`
-A complete list of all timezone options can be found here: https://garygregory.wordpress.com/2013/06/18/what-are-the-java-timezone-ids/
-<br> Some popular options are:
-```
-CDT
-EST
-UCT
-GMT
-MST
-```
 
 
 
