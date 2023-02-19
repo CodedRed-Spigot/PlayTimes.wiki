@@ -22,12 +22,12 @@ playtime:
   locale: "US"
   timezone: "CDT"
 ```
-`format` is fully customizable. <br>
+### `format` is fully customizable. <br>
 Some examples of format usages: <br>
 <img src="https://imgur.com/u1Ivn8H.png" width=450 alt="Example Chart" title="Format Examples">
 <br> Additional information can be found here: https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html
 
-<br> Next, `locale`. 
+### <br> Next, `locale`. 
 <br> Some popular locale values are:
 ```
 en-US
@@ -44,6 +44,16 @@ es-MX
 <br> A **complete** list of all locale options can be found here: https://www.oracle.com/java/technologies/javase/jdk8-jre8-suported-locales.html
 <br> Additional information about Locale can be found here: https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html
 
+### `timezone`
+A complete list of all timezone options can be found here: https://garygregory.wordpress.com/2013/06/18/what-are-the-java-timezone-ids/
+<br> Some popular options are:
+```
+CDT
+EST
+UCT
+GMT
+MST
+```
 
 
 
