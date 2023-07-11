@@ -1,99 +1,63 @@
-# PAPI Placeholders
-`PlayTimes AUTOMATICALLY REGISTERS its placeholders into PAPI, you do not need to download anything!`  
+# 📌 PAPI Placeholders
 
-***
+PlayTimes *automatically registers* its placeholders into PAPI, so you don't need to download anything extra!
 
-Below I listed the current supported PAPI Placeholders:   
-&nbsp;   
-`%PlayTimes_playtime%` - returns player's playtime  
-`%PlayTimes_uptime%`    - returns server uptime  
-`%PlayTimes_joindate%`  - returns players joindate   
-`%PlayTimes_topname1%` - returns the #1 player with the most playtime (returns their name)   
-`%PlayTimes_toptime1%` - returns the #1 time (player #1's time)  
+---
 
-You can go from 1 - 10 with this!  
-Example) If you want the 3rd top playtime name and time do:  
-`%PlayTimes_topname3%` and `%PlayTimes_toptime3%`    
+Here are the current supported PAPI placeholders:
 
-Complete list:  
-`%PlayTimes_topname1%`  
-`%PlayTimes_topname2%`  
-`%PlayTimes_topname3%`   
-`%PlayTimes_topname4%`   
-`%PlayTimes_topname5%`   
-`%PlayTimes_topname6%`   
-`%PlayTimes_topname7%`   
-`%PlayTimes_topname8%`   
-`%PlayTimes_topname9%`   
-`%PlayTimes_topname10%`   
+* `%PlayTimes_playtime%`: Returns a player's playtime.
+* `%PlayTimes_uptime%`: Returns server uptime.
+* `%PlayTimes_joindate%`: Returns a player's join date.
+* `%PlayTimes_topname1%`: Returns the name of the player with the most playtime.
+* `%PlayTimes_toptime1%`: Returns the #1 time (player #1's time).
 
-`%PlayTimes_toptime1%`   
-`%PlayTimes_toptime2%`   
-`%PlayTimes_toptime3%`   
-`%PlayTimes_toptime4%`   
-`%PlayTimes_toptime5%`   
-`%PlayTimes_toptime6%`   
-`%PlayTimes_toptime7%`   
-`%PlayTimes_toptime8%`   
-`%PlayTimes_toptime9%`   
-`%PlayTimes_toptime10%`   
+You can adjust the last two placeholders to get the top 1 to 10 players. For example, for the 3rd top player, use `%PlayTimes_topname3%` and `%PlayTimes_toptime3%`.
 
-***
+---
 
-> How do I enable PlayTimes Placeholders in other plugins?  
+## How to Enable PlayTimes Placeholders in Other Plugins
 
-Luckily, PlayTimes does everything for you! Follows the steps below.
+PlayTimes does all the work for you. Just follow these steps:
 
-Step 1: Make sure you have [PAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) downloaded on your server  
-Step 2: Download [PlayTimes](https://www.spigotmc.org/resources/playtimes-check-players-playtime-server-uptime.58858/)
-Step 3: Restart the server and check if PAPI downloaded the placeholders! Use `/papi list`.  
-Step 4: If you are experiencing issues, make sure you have the latest version of PAPI and PlayTimes installed. Try restarting your server once more.  
-  
-&nbsp;  
+1. Make sure you have [PAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) downloaded on your server.
+2. Download [PlayTimes](https://www.spigotmc.org/resources/playtimes-check-players-playtime-server-uptime.58858/).
+3. Restart the server and check if PAPI downloaded the placeholders! Use `/papi list`.
+4. If you're experiencing issues, make sure you have the latest versions of PAPI and PlayTimes installed, and try restarting your server once more.
 
-> How do I use *other* plugin placeholders in PlayTimes
+---
 
-If you are wanting to use other Placeholders from PAPI inside PlayTimes its fairly simple!
+## How to Use Other Plugin Placeholders in PlayTimes
 
-Step 1: Make sure you have [PAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) downloaded on your server    
-Step 2. Download the placeholders, `/papi ecloud download (name)`  
-Step 3. Reload papi, `/papi reload`  
-Step 4. Make sure to have `use-papi-placeholders: true` in the PlayTimes config.yml!  
-Step 5. Reload PlayTimes  
-Step 6. Use the placeholders in PlayTime!  
+If you want to use placeholders from other PAPI plugins in PlayTimes, follow these steps:
 
- 
-&nbsp;  
+1. Make sure you have [PAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) downloaded on your server.
+2. Download the placeholders with the command `/papi ecloud download (name)`.
+3. Reload PAPI with the command `/papi reload`.
+4. Set `use-papi-placeholders: true` in the PlayTimes config.yml.
+5. Reload PlayTimes.
+6. You can now use the placeholders in PlayTimes!
 
-> Using HolographicDisplays with PlayTimes  
+---
 
-To use PlaceholderAPI placeholders in HolographicDisplays holograms, you need to install [HolographicExtension](https://www.spigotmc.org/resources/holographicextension.18461/) or [Holographic Placeholders [HoloExtension]](https://www.spigotmc.org/resources/holographic-placeholders-holoextension.64535/).  
+## Using HolographicDisplays with PlayTimes  
 
-***
+To use PAPI placeholders in HolographicDisplays holograms, you need to install [HolographicExtension](https://www.spigotmc.org/resources/holographicextension.18461/) or [Holographic Placeholders [HoloExtension]](https://www.spigotmc.org/resources/holographic-placeholders-holoextension.64535/).
 
-&nbsp;  
-&nbsp;   
+---
 
-# Built-in Placeholders  
+# 🎯 Built-in Placeholders
 
-`%player%` - Get player's name.  
+PlayTimes also supports these built-in placeholders:
 
-`%time%` - Get player's playtime.  
+* `%player%`: Get the player's name.
+* `%time%`: Get the player's playtime.
+* `%timesjoined%`: Get the number of times the player joined.
+* `%joindate%`: Get the date when the player joined.
+* `%place%`: Get the place in the top leaderboard (only for /toppt).
+* `%player%`: Get the player name (only for /toppt).
+* `%timeleft%`: Get the time left in cooldown for /toppt.
 
-`%timesjoined%` - Get # of times player joined.  
+---
 
-`%joindate%` - Gets the date which the player has joined.  
-
-`%place%` - Gets place in top leaderboard (only for /toppt)  
-
-`%player%` - Gets player name (only for /toppt)  
-
-`%timeleft%` - Gets time left in cooldown for /toppt  
-
-
-
-***
-
-
-`Want more Placeholders?`  
-Request to have placeholders added/changed [here!](https://github.com/CodedRed-Spigot/PlayTimes/issues)
+Do you want more placeholders? Feel free to [submit a request](https://github.com/CodedRed-Spigot/PlayTimes/issues) for new placeholders!
