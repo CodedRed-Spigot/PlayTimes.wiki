@@ -1,47 +1,29 @@
-## **This information is related to the upcoming PlayTimes update v1.5.**
+## 📝 Prefix
 
-## prefix
-Prefix will show before 'player-not-found' & 'player-never-joined' messages <br>
-`prefix: "&7[&b&lPlayTimes&7]"` <br>
-To completely remove the prefix change the value to:
-`prefix: ""`
+The prefix will display before the 'player-not-found' and 'player-never-joined' messages. You can set it as follows:
 
-## use-papi-placeholders
-  Only enable this if you are using PAPI holders in PlayTimes <br>
-  If you want to use PlayTimes placeholders in other plugins... <br>
-  Just download PAPI and it will *automatically* register <br>
-`use-papi-placeholders: true` [true/false]
-<br> More placeholder info found here: https://github.com/CodedRed-Spigot/PlayTimes/wiki/Placeholders
+\```yaml
+prefix: "&7[&b&lPlayTimes&7]"
+\```
+To completely remove the prefix, simply set the value to an empty string:
 
-## playtime settings
+\```yaml
+prefix: ""
+\```
 
-First I'll mention the `format`, `locale`, and `timezone`. <br>
-```
-playtime:
-  format: "HH:mm:ss"
-  locale: "US"
-```
-### `format`
-Some examples of format usages: <br>
-<img src="https://imgur.com/u1Ivn8H.png" width=450 alt="Example Chart" title="Format Examples">
-<br> Additional information can be found here: https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html
+---
 
-### <br> `locale`. 
-Some popular locale values are:
-```
-en-US
-en-CA
-en-IN
-en-AU
-zh-HK
-zh-TW
-fi-FR
-de-DE
-es-ES
-es-MX
-```
-<br> A **complete** list of all locale options can be found here: https://www.oracle.com/java/technologies/javase/jdk8-jre8-suported-locales.html
-<br> Additional information about Locale can be found here: https://docs.oracle.com/javase/8/docs/api/java/util/Locale.html
+## 🔄 Use PAPI Placeholders
 
+Only enable this setting if you're using PAPI placeholders in PlayTimes. If you want to use PlayTimes placeholders in other plugins, just download PAPI and it will *automatically* register.
 
+\```yaml
+use-papi-placeholders: true
+\```
+Acceptable values are `true` and `false`. More information about placeholders can be found [here](https://github.com/CodedRed-Spigot/PlayTimes/wiki/Placeholders).
 
+---
+
+## ⚙️ Playtime Settings
+
+More information coming soon.
