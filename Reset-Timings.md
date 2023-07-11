@@ -1,36 +1,33 @@
-### How to reset player playtimes
-**PlayTimes does not have an Official way to reset the time.**   
-This feature is being worked on. Until then you can do it manually!
+### 🔄 How to Reset Player Playtimes
 
-***
+**Currently, PlayTimes doesn't officially support playtime resetting.** However, you can manually reset playtimes by following these steps:
+
+---
+
 > Step 1:  
 
-Turn your server off   
-&nbsp;   
+Turn off your server.
+
 > Step 2:  
 
--> Open the **World folder**  
--> Open the **Stats folder**  
--> Then select the UUID of the player you want to change.   
-&nbsp;   
+Navigate to the `World` folder, open the `Stats` folder, and select the UUID of the player whose playtime you want to reset.
+
 > Step 3:   
 
-To change the time you must change the playtime value.   
-_If your server is running 1.11 or older use the `playOneMinute` value._  
-_If the server is running 1.12 - 1.16, use the `play_one_minute` value._   
-_If your server is running 1.17 or newer, use the `play_time` value._   
+Depending on your server's version, modify the playtime value accordingly:
 
-Set this value to `0` to completely reset the time.    
-This must be done when the server is fully stopped or the changes won't apply.   
-&nbsp;   
-> Finally...
+* For servers running 1.11 or older, modify the `playOneMinute` value.
+* For servers running between 1.12 and 1.16, modify the `play_one_minute` value.
+* For servers running 1.17 or newer, modify the `play_time` value.
 
-Before saving, make sure the file is still valid by copy-pasting it into this website https://jsonlint.com/.  
-**We are not responsible if you break anything by editing these files.**  
-&nbsp;   
+To completely reset the playtime, set the relevant value to `0`. Make sure to perform these changes when the server is fully stopped; otherwise, the changes won't apply.
 
-***
+> Final Step:  
 
-**Note**: _In extreme situations_, such as server openings, you may want to consider deleting the whole JSON file inside the stats folder. Just remember this will affect many saved values. To see all statistics values in the file check out this site https://minecraft.fandom.com/wiki/Statistics  
+Before saving, ensure the file's validity by pasting its content on this website: [JSONLint](https://jsonlint.com/). We are not responsible for any damage caused by modifying these files.
 
-`Soon there will be a feature inside PlayTimes to allow resets with a command. Please be patient and thank you for using PlayTimes!  ` 
+---
+
+**Note**: In extreme situations, such as server launches, you might want to consider deleting the entire JSON file inside the `Stats` folder. This action will affect many saved values, so proceed with caution. To see all the statistics values in the file, visit this [website](https://minecraft.fandom.com/wiki/Statistics).
+
+In the future, PlayTimes plans to introduce a feature that will allow playtime resets using a simple command. Please be patient, and thank you for using PlayTimes!
