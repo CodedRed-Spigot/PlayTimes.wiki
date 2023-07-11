@@ -6,7 +6,7 @@ Delve into the world of PlayTimes, your one-stop solution for tracking and manag
 
 ## 🚀 Key Features
 
-* **Custom Messages:** Tailor communication to your liking!
+* **Custom Messages:** Tailor messages to your liking!
 * **Player Statistics:** Easily access total time played on the server!
 * **Offline Player Insight:** Gain understanding of offline players' online playtime!
 * **Server Uptime:** Get real-time server status!
