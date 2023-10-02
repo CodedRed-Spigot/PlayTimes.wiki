@@ -9,6 +9,7 @@ Here are the current supported PAPI placeholders:
 * `%PlayTimes_playtime%`: Returns a player's playtime.
 * `%PlayTimes_uptime%`: Returns server uptime.
 * `%PlayTimes_joindate%`: Returns a player's join date.
+* `%PlayTimes_timesjoined%`: Returns the number of times a player joined the server.
 * `%PlayTimes_topname1%`: Returns the name of the player with the most playtime.
 * `%PlayTimes_toptime1%`: Returns the #1 time (player #1's time).
 
