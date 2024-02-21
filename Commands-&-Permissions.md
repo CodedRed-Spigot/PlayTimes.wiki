@@ -7,7 +7,7 @@ Here are the primary commands you'll use with PlayTimes:
 * **/playtime block (player)**: Block a player from appearing on the leaderboards.
 * **/playtime unblock (player)**: Allow a previously blocked player to appear on the leaderboards.
 * **/playtime top**: Shortcut for /toppt - check the leaderboard for playtime.
-* **/playtime debug**: Admin command - displays playtime information that's helpful when bug fixing.
+* **/playtime version**: Admin command - displays playtime information that's helpful when bug fixing.
 * **/playtime help**: Admin command - displays command usage.
 * **/uptime**: Check the server's uptime.
 * **/playtime reload**: Reload the server.
