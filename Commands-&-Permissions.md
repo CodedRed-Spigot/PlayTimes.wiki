@@ -36,3 +36,4 @@ The following permissions can be assigned to control who can use different aspec
 * **pt.block**: Allows blocking players from being on the leaderboard.
 * **pt.top**: Allows usage of /toppt.
 * **pt.block-cooldown**: Bypass the cooldown for /toppt.
+* **pt.seevanished**: See vanished players in tab completion.
