@@ -49,7 +49,10 @@ Placeholders allow the integration of playtime data into your server's plugins a
 - **Plugin Use**:
   - `%rawtime_serverId%` - The total time spent on the server.
   - `%afktime_serverId%` - The time spent AFK (Away From Keyboard) on the server.
-  - `%playtime_serverId%` - The active playtime on the server.
+  - `%playtime_serverId%` - The active playtime on the server (rawtime minus afktime, if afk is enabled).
+  - `%global_playtime%` - The total playtime from all servers.
+  - `%global_rawtime%` - The total rawtime from all servers.
+  - `%global_afktime%` - The total afktime from all servers.
 
 - **For PlaceholderAPI (PAPI) Integration**:
   - `%PlayTimes_rawtime_serverId%`
