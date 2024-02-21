@@ -52,7 +52,9 @@ To use PAPI placeholders in HolographicDisplays holograms, you need to install [
 PlayTimes also supports these built-in placeholders:
 
 * `%player%`: Get the player's name.
-* `%time%`: Get the player's playtime.
+* `%playtime%`: Get the player's playtime (rawtime minus afktime, if afk enabled).
+* `%afktime%`: Get the player's afktime.
+* `%rawtime%`: Get the player's rawtime (pure playtime without afktime removed from it).
 * `%timesjoined%`: Get the number of times the player joined.
 * `%joindate%`: Get the date when the player joined.
 * `%place%`: Get the place in the top leaderboard (only for /toppt).
@@ -60,5 +62,9 @@ PlayTimes also supports these built-in placeholders:
 * `%timeleft%`: Get the time left in cooldown for /toppt.
 
 ---
+
+# Looking for Database/Multi-Server placeholders?
+
+Check them out here: https://github.com/CodedRed-Spigot/PlayTimes/wiki/Bungee-Support#placeholders
 
 Do you want more placeholders? Feel free to [submit a request](https://github.com/CodedRed-Spigot/PlayTimes/issues) for new placeholders!
