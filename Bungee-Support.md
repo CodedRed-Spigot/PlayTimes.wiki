@@ -63,4 +63,4 @@ Placeholders allow the integration of playtime data into your server's plugins a
   - `%PlayTimes_global_afktime%`
 
 Remember to replace `serverId` with your actual server ID (e.g., `%playtime_survival%`) to retrieve the correct data for each server.
-
+Global placeholders grab the time for all servers in database.
